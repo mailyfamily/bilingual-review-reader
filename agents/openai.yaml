@@ -1,0 +1,4 @@
+interface:
+  display_name: "双语对照审阅"
+  short_description: "把学生论文、报告或文档整理成左右双栏双语审阅界面。"
+  default_prompt: "请用双语对照审阅整理这个文档，生成左右双栏 HTML、Markdown 对照文件和 source map，方便按段落锚点分析。"
